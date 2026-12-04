@@ -1,17 +1,17 @@
-# ghostledger-contract
+ï»¿# ghostledger-contract
 
-Soroban smart contract for GhostLedger — on-chain incident anchoring for Poltergeist.
+Soroban smart contract for GhostLedger - on-chain incident anchoring for Poltergeist.
 
 When an analyst finishes a network investigation in Poltergeist, they anchor a
 SHA-256 hash of the report on Stellar. The contract records who anchored it, when,
-and the severity summary — permanently and verifiably, without any trusted intermediary.
+and the severity summary - permanently and verifiably, without any trusted intermediary.
 
 ## Stack
 
 - Rust 2021 edition
 - soroban-sdk 22.0.0
 - Stellar CLI 28+
-- Target: wasm32-unknown-unknown
+- Target: wasm32v1-none
 
 ## Contract: `anchor`
 
@@ -25,14 +25,14 @@ and the severity summary — permanently and verifiably, without any trusted inter
 
 ```bash
 # Build
-cargo build --target wasm32-unknown-unknown --release --package ghostledger-anchor
+stellar contract build
 
 # Test
-cargo test --all
+cargo test --package ghostledger-anchor
 
-# Deploy to testnet (after stellar keys fund)
+# Deploy to testnet
 stellar contract deploy \
-  --wasm target/wasm32-unknown-unknown/release/ghostledger_anchor.wasm \
+  --wasm target/wasm32v1-none/release/ghostledger_anchor.wasm \
   --source <YOUR_KEY_ALIAS> \
   --network testnet
 ```
@@ -41,10 +41,14 @@ stellar contract deploy \
 
 | Network | Contract ID |
 |---|---|
-| Testnet | _TBD after deployment_ |
-| Mainnet | _TBD_ |
+| Testnet | `CCCKAUHDEKEN52JPV6T7GGEPAH2DZRJTTEOMJJH5WFUNEZLXYDKBTUQG` |
+| Mainnet | TBD |
+
+## Explorer
+
+[View on Stellar Expert (testnet)](https://stellar.expert/explorer/testnet/contract/CCCKAUHDEKEN52JPV6T7GGEPAH2DZRJTTEOMJJH5WFUNEZLXYDKBTUQG)
 
 ## Related repos
 
-- [Poltergeist](https://github.com/POlTERGEIST-App/Poltergeist) — the network log analysis frontend + backend
-- ghostledger-app — TypeScript SDK and UI integration _(coming soon)_
+- [Poltergeist](https://github.com/POlTERGEIST-App/Poltergeist) - network log analysis frontend + backend
+- ghostledger-app - TypeScript SDK and UI integration (coming soon)
