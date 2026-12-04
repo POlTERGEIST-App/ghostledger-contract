@@ -8,7 +8,7 @@ pub struct ReportRecord {
     pub severity:    u32,    // 3=high  2=medium  1=low
     pub findings:    u32,    // total finding count in the report
     pub anchored_at: u64,    // ledger timestamp at anchor time
-    pub scenario:    Symbol, // "upload"|"port_scan"|"brute_force"|"data_exfiltration"
+    pub scenario:    Symbol, // "upload"|"port_scan"|"brute_force"|"data_exfiltration"|"stellar_account"|"stellar_demo"
 }
 
 #[contracttype]

@@ -1,5 +1,5 @@
 [package]
-name = "ghostledger-anchor"
+name = "poltergeist-anchor-contract"
 version = "0.1.0"
 edition = "2021"
 publish = false
