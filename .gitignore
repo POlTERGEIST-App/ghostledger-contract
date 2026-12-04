@@ -2,3 +2,5 @@ target/
 .soroban/
 *.wasm
 Cargo.lock
+
+contracts/anchor/test_snapshots/
