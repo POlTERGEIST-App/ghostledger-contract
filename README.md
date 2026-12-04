@@ -2,7 +2,6 @@
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Stellar](https://img.shields.io/badge/Stellar-Network-7D00FF)](https://stellar.org)
-[![Drips Wave](https://img.shields.io/badge/Drips-Wave-00D1FF)](https://www.drips.network/wave/stellar)
 
 Soroban smart contract for **Poltergeist** — on-chain report anchoring for network forensics investigations.
 
