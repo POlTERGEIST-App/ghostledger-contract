@@ -92,7 +92,7 @@ VITE_POLTERGEIST_CONTRACT_ID=<CONTRACT_ID_FROM_DEPLOY>
 
 | Network | Contract ID | Explorer |
 |---------|-------------|----------|
-| Testnet | `CCCKAUHDEKEN52JPV6T7GGEPAH2DZRJTTEOMJJH5WFUNEZLXYDKBTUQG` | [StellarExpert](https://stellar.expert/explorer/testnet/contract/CCCKAUHDEKEN52JPV6T7GGEPAH2DZRJTTEOMJJH5WFUNEZLXYDKBTUQG) |
+| Testnet | `CA4KQZEIMYEUXLSA25C27KX7ROVZKK5BSWXY6UYFJ7KQOFQKBC7MBK6R` | [StellarExpert](https://stellar.expert/explorer/testnet/contract/CA4KQZEIMYEUXLSA25C27KX7ROVZKK5BSWXY6UYFJ7KQOFQKBC7MBK6R) |
 | Mainnet | TBD (awaiting audit) | — |
 
 ---
