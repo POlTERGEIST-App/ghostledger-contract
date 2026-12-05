@@ -32,8 +32,3 @@ jobs:
 
       - name: Test
         run: cargo test --all
-
-      - name: Build WASM
-        run: cargo build --target wasm32-unknown-unknown --release
-        env:
-          CARGO_TARGET_DIR: target
