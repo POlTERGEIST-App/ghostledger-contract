@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Stellar](https://img.shields.io/badge/Stellar-Network-7D00FF)](https://stellar.org)
-[![Drips Wave](https://img.shields.io/badge/Drips-Wave-7D00FF)](https://www.drips.network/wave/stellar)
+
 
 > Anchor investigation reports on the Stellar blockchain. Prove when an analyst completed a forensic investigation. Immutable, verifiable, low-cost.
 
